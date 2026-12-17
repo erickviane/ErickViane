@@ -90,7 +90,7 @@ def capa():
 <animateTransform attributeName="gradientTransform" type="translate" values="0 0;260 0;0 0" dur="9s" repeatCount="indefinite"/></linearGradient>"""
 
     # selo "trabalhando para o exterior"
-    selo = "Trabalhando para o exterior desde 2024"
+    selo = "Trabalhando para o exterior há mais de 4 anos"
     sw = IN.largura_texto(selo, 14.5, 500) + 54
     selo_svg = f"""<g class="s" style="animation-delay:.05s">
 <rect x="64" y="64" width="{sw:.0f}" height="36" rx="18" fill="#ffffff08" stroke="#ffffff1f"/>
@@ -166,7 +166,7 @@ def capa():
 # ---------------------------------------------------------------- números
 def numeros():
     w, h = 1200, 176
-    dados = [("15+", "anos de", "experiência"), ("50+", "projetos", "entregues"), ("10+", "empresas", "atendidas"), ("2+", "anos trabalhando", "para o exterior")]
+    dados = [("15+", "anos de", "experiência"), ("50+", "projetos", "entregues"), ("10+", "empresas", "atendidas"), ("4+", "anos trabalhando", "para o exterior")]
     css = "@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.s{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}"
     cw, gap = 285, 20
     partes = []
@@ -179,7 +179,7 @@ def numeros():
 <text x="{x + 26}" y="92" class="h" font-size="58" font-weight="700" letter-spacing="-1.5" fill="url(#gr)">{n}</text>
 <text x="{x + 28}" y="124" class="b" font-size="17.5" fill="{TXT2}">{esc(l1)}</text>
 <text x="{x + 28}" y="148" class="b" font-size="17.5" fill="{TXT2}">{esc(l2)}</text></g>""")
-    desc = "15+ anos de experiência, 50+ projetos entregues, 10+ empresas atendidas, 2+ anos trabalhando para o exterior."
+    desc = "15+ anos de experiência, 50+ projetos entregues, 10+ empresas atendidas, 4+ anos trabalhando para o exterior."
     salvar("numeros.svg", doc(w, h, "".join(partes), css, titulo="Números", desc=desc))
 
 
@@ -424,15 +424,15 @@ def readme():
     trajeto = "; ".join(f"{a}: {p}, {o}" for a, p, o in TRAJETORIA)
     stack_alt = " | ".join(f"{t}: {', '.join(i)}" for t, _, i in STACK)
     depo = "\n\n".join(f"> {t}\n>\n> **{n}** · {c}" for t, n, c in DEPOIMENTOS)
-    md = f"""<a href="https://erickviane.com"><img src="assets/capa.svg" width="100%" alt="Erick Viane: Especialista em Growth &amp; RevOps e Desenvolvedor Full-Stack. Trabalhando para o exterior desde 2024."></a>
+    md = f"""<a href="https://erickviane.com"><img src="assets/capa.svg" width="100%" alt="Erick Viane: Especialista em Growth &amp; RevOps e Desenvolvedor Full-Stack. Trabalhando para o exterior há mais de 4 anos."></a>
 
-<img src="assets/numeros.svg" width="100%" alt="15+ anos de experiência, 50+ projetos entregues, 10+ empresas atendidas, 2+ anos trabalhando para o exterior">
+<img src="assets/numeros.svg" width="100%" alt="15+ anos de experiência, 50+ projetos entregues, 10+ empresas atendidas, 4+ anos trabalhando para o exterior">
 
 {sec("01")}
 
 Sou **especialista em Growth e RevOps** e **desenvolvedor full-stack**, de Belo Horizonte para o mundo. Ajudo empresas a desenhar e operar os sistemas que transformam marketing, vendas e produto em receita mensurável, e escrevo o código que faz isso rodar.
 
-São mais de 15 anos entre TI, desenvolvimento full-stack, coordenação de produto e growth engineering. Desde 2024 trabalho remotamente para o exterior, conduzindo growth e revenue operations para um time e um mercado globais.
+São mais de 15 anos entre TI, desenvolvimento full-stack, coordenação de produto e growth engineering. Há mais de 4 anos trabalho remotamente para o exterior, conduzindo growth e revenue operations para um time e um mercado globais.
 
 ```console
 $ whoami

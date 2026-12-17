@@ -1,12 +1,12 @@
-<a href="https://erickviane.com"><img src="assets/capa.svg" width="100%" alt="Erick Viane: Especialista em Growth &amp; RevOps e Desenvolvedor Full-Stack. Trabalhando para o exterior desde 2024."></a>
+<a href="https://erickviane.com"><img src="assets/capa.svg" width="100%" alt="Erick Viane: Especialista em Growth &amp; RevOps e Desenvolvedor Full-Stack. Trabalhando para o exterior há mais de 4 anos."></a>
 
-<img src="assets/numeros.svg" width="100%" alt="15+ anos de experiência, 50+ projetos entregues, 10+ empresas atendidas, 2+ anos trabalhando para o exterior">
+<img src="assets/numeros.svg" width="100%" alt="15+ anos de experiência, 50+ projetos entregues, 10+ empresas atendidas, 4+ anos trabalhando para o exterior">
 
 <img src="assets/secao-01.svg" width="100%" alt="01 · Sobre mim: Crescimento na interseção entre tecnologia e estratégia">
 
 Sou **especialista em Growth e RevOps** e **desenvolvedor full-stack**, de Belo Horizonte para o mundo. Ajudo empresas a desenhar e operar os sistemas que transformam marketing, vendas e produto em receita mensurável, e escrevo o código que faz isso rodar.
 
-São mais de 15 anos entre TI, desenvolvimento full-stack, coordenação de produto e growth engineering. Desde 2024 trabalho remotamente para o exterior, conduzindo growth e revenue operations para um time e um mercado globais.
+São mais de 15 anos entre TI, desenvolvimento full-stack, coordenação de produto e growth engineering. Há mais de 4 anos trabalho remotamente para o exterior, conduzindo growth e revenue operations para um time e um mercado globais.
 
 ```console
 $ whoami
