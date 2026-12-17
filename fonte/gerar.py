@@ -432,7 +432,7 @@ def readme():
 
 Sou **especialista em Growth e RevOps** e **desenvolvedor full-stack**, de Belo Horizonte para o mundo. Ajudo empresas a desenhar e operar os sistemas que transformam marketing, vendas e produto em receita mensurável, e escrevo o código que faz isso rodar.
 
-São mais de 15 anos entre TI, desenvolvimento full-stack, coordenação de produto e growth engineering. Há mais de 4 anos trabalho remotamente para o exterior, conduzindo growth e revenue operations para um time e um mercado globais.
+São mais de 15 anos entre TI, desenvolvimento full-stack, coordenação de produto e growth engineering. Há mais de 4 anos trabalho para o exterior, conduzindo growth e revenue operations para um time e um mercado globais.
 
 ```console
 $ whoami
